@@ -146,8 +146,8 @@ pip install -r requirements.txt
 1. TerraClimate - Microsoft Planetary Computer
 2. Wikipedia - Frogs
 3. GBIF - Global Biodiversity Information Facility
-4. Rowley JJL, Callaghan CT (2020). The FrogID dataset: expert-validated occurrence records of Australia's frogs collected by citizen scientists. ZooKeys 912: 139-151. https://doi.org/10.3897/zookeys.912.38253
-5. Campbell KS, Baltensperger AP, Kerby JL (2024). Random Frogs: using future climate and land-use scenarios to predict amphibian distribution change in the Upper Missouri River Basin. Landscape Ecology 39, 61. https://doi.org/10.1007/s10980-024-01841-z
+4. Rowley JJL, Callaghan CT (2020). The FrogID dataset: expert-validated occurrence records of Australia's frogs collected by citizen scientists. ZooKeys 912: 139-151. <https://doi.org/10.3897/zookeys.912.38253>
+5. Campbell KS, Baltensperger AP, Kerby JL (2024). Random Frogs: using future climate and land-use scenarios to predict amphibian distribution change in the Upper Missouri River Basin. Landscape Ecology 39, 61. <https://doi.org/10.1007/s10980-024-01841-z>
 
 ## Quick Start
 
